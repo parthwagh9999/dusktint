@@ -6,6 +6,16 @@
 
 ![DuskTint Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Brightness & Sepia Panel | 2. Custom Tint Sliders |
+| :---: | :---: |
+| ![1. Brightness & Sepia Panel](docs/01-overview.png)<br>_Configure smart dark inversion, sepia warmth, and image dimming._ | ![2. Custom Tint Sliders](docs/02-action.png)<br>_Fine-tuned brightness, contrast, and eye-safe sepia calibration._ |
+
+| 3. Live Webpage Dark Transformation | 4. Per-Site Exclusion Toggle |
+| :---: | :---: |
+| ![3. Live Webpage Dark Transformation](docs/03-controls.png)<br>_Applies glare-free inverted styling while preserving image visibility._ | ![4. Per-Site Exclusion Toggle](docs/04-result.png)<br>_Exclude specific domains from dark rendering cleanly._ |
+
 ## Overview
 Eye-friendly universal dark mode with zero-flash injection, presets, warm sepia filter, and bright-image dimming. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -56,6 +66,10 @@ content/
   dusk_engine.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
